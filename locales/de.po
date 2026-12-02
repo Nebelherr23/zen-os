@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: zenos 3.0.0\n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-12-02 08:10+0000\n"
+"PO-Revision-Date: 2026-12-03 08:54+0000\n"
 "Last-Translator: Kaltenstein <kaltenstein@mercury-labs.de>\n"
 "Language-Team: German <http://weblate.mercury-labs.de/projects/zenos/zen-os-"
 "plugin/de/>\n"
@@ -107,7 +107,7 @@ msgstr "%1 Std. %2 Min."
 #. Context: Einheit für Mengen oder Zeitangaben in der Lesezeitanzeige der Lesestatusleiste. Einheit für Mengen oder Zeitangaben in den Einstellungen zu Darstellung und Verhalten der Leseansicht.
 #: reader_footer_time_format.lua:33 reader_settings.lua:1329
 msgid "%1m"
-msgstr "%1 Min"
+msgstr "%1 Min."
 
 #. Type: status
 #. Context: Statusanzeige in der Buchbibliothek.
@@ -125,7 +125,7 @@ msgstr "%d%% gelesen"
 #. Context: Text mit eingesetzten Werten in den Einstellungen zu Lesezielen und im zugehörigen Startseiten-Widget.
 #: reading_goals.lua:87
 msgid "%s books goal"
-msgstr "%s Bücher-Ziel"
+msgstr "%s Ziel-Bücher"
 
 #. Type: format
 #. Context: Text mit eingesetzten Werten in den Einstellungen zu Lesezielen und im zugehörigen Startseiten-Widget.
@@ -209,13 +209,13 @@ msgstr "1 Sprache"
 #. Context: Untertitel in den Bibliotheksgruppen nach Autoren, Reihen und Schlagwörtern.
 #: group_view.lua:1435
 msgid "1 series"
-msgstr "1 Reihe"
+msgstr "1 Serie"
 
 #. Type: subtitle
 #. Context: Untertitel in den Bibliotheksgruppen nach Autoren, Reihen und Schlagwörtern.
 #: group_view.lua:1432
 msgid "1 tag"
-msgstr "1 Tag"
+msgstr "1 Schlagwort/Tag"
 
 #. Type: option
 #. Context: Auswählbare Option in der Einrichtungsanleitung.
@@ -257,7 +257,7 @@ msgstr "90°"
 #. Context: Einheit für Mengen oder Zeitangaben in der Lesezeitanzeige der Lesestatusleiste.
 #: reader_footer_time_format.lua:30
 msgid "< %1m"
-msgstr "< %1 Min"
+msgstr "< %1 Min."
 
 #. Type: message
 #. Context: Hinweis in den Menüs und Dialogen zum Archivieren von Büchern.
@@ -383,7 +383,7 @@ msgstr "Katalog hinzufügen"
 #. Context: Bezeichnung einer Einstellung in den Einstellungen zu Schaltflächen und Seiten des Schnellzugriffs.
 #: app_launcher_settings.lua:542
 msgid "Add control"
-msgstr "Steuerung hinzufügen"
+msgstr "Steuerelement hinzufügen"
 
 #. Type: message
 #. Context: Hinweis in der Einrichtungsanleitung.
@@ -450,8 +450,8 @@ msgstr "Adresse"
 #: menu_tour.lua:15
 msgid "Adjust KOReader settings here. These tabs were previously located in the top menu"
 msgstr ""
-"Hier können Sie die KOReader-Einstellungen anpassen. Diese Registerkarten "
-"befanden sich zuvor im oberen Menü."
+"Hier können Sie die KOReader-Einstellungen anpassen. Diese Tabs befanden "
+"sich zuvor im oberen Menü."
 
 #. Type: setting
 #. Context: Bezeichnung einer Einstellung in den allgemeinen Einstellungen.
@@ -505,19 +505,19 @@ msgstr "Alle Einstellungen befinden sich in einem einheitlichen Tab. Dieses Icon
 #. Context: Bezeichnung einer Einstellung in den Einstellungen zu Aufbau und Widgets der Startseite. Bezeichnung einer Einstellung in den Einstellungen zur Navigationsleiste.
 #: home_settings.lua:1307 navbar_settings.lua:393
 msgid "All tags"
-msgstr "Alle Tags"
+msgstr "Alle Schlagworte/Tags"
 
 #. Type: setting
 #. Context: Bezeichnung einer Einstellung in den Einstellungen zu Lesestatistiken.
 #: stats_settings.lua:31
 msgid "All time"
-msgstr "Gesamt"
+msgstr "Insgesamt"
 
 #. Type: label
 #. Context: Bezeichnung auf der Seite der Lesestatistiken.
 #: stats_page.lua:64
 msgid "All Time"
-msgstr "Gesamt"
+msgstr "Insgesamt"
 
 #. Type: action
 #. Context: { { text = ({ all = _("All words"), any = _("Any word"), phrase = _("Phrase") })[rule.mode], callback = function() rule.mode = ({ all = "any", any = "phrase", phrase = "all" })[rule.mode]
@@ -535,19 +535,19 @@ msgstr "Löschen erlauben"
 #. Context: Bezeichnung einer Einstellung in den erweiterten Einstellungen.
 #: advanced_settings.lua:50
 msgid "Allow dragging reader modals"
-msgstr "Ziehen von Leser-Modalen zulassen"
+msgstr "Ziehen von Leser-Modals zulassen"
 
 #. Type: error
 #. Context: Fehlermeldung im Editor für Buchmetadaten.
 #: metadata_editor.lua:1094 metadata_editor.lua:1178 metadata_editor.lua:38
 msgid "An EPUB language is required."
-msgstr "Es wird eine EPUB-Sprache benötigt."
+msgstr "Es wird eine Sprache im EPUB benötigt."
 
 #. Type: title
 #. Context: Überschrift im Editor für Buchmetadaten.
 #: metadata_editor.lua:1093 metadata_editor.lua:1175 metadata_editor.lua:37
 msgid "An EPUB title is required."
-msgstr "Ein EPUB-Titel ist erforderlich."
+msgstr "Ein Titel ist im EPUB erforderlich."
 
 #. Type: dialog
 #. Context: Text eines Dialogs im Kontextmenü für Bücher und Ordner.
@@ -625,7 +625,7 @@ msgstr "Sind Sie sicher, dass Sie das ZenPM-Plugin installieren möchten?"
 #. Context: Text eines Dialogs im Hauptmenü der Zen-Einstellungen.
 #: zen_settings.lua:97
 msgid "Are you sure you want to quit KOReader?"
-msgstr "Sind Sie sicher, dass Sie KOReader verlassen möchten?"
+msgstr "Sind Sie sicher, dass Sie KOReader beenden möchten?"
 
 #. Type: dialog
 #. Context: Text eines Dialogs im Bereich der Schnelleinstellungen.
@@ -643,25 +643,25 @@ msgstr "Anordnen"
 #. Context: Bezeichnung einer Einstellung in den Einstellungen zu Darstellung und Verhalten der Leseansicht. Bezeichnung einer Einstellung in den Einstellungen zur Statusleiste der Bibliothek.
 #: reader_settings.lua:572 status_bar_settings.lua:324
 msgid "Arrange center items"
-msgstr "Mittlere Elemente anordnen"
+msgstr "Elemente in der Mitte anordnen"
 
 #. Type: title
 #. Context: Überschrift in der unteren Statusleiste der Leseansicht.
 #: reader_footer.lua:290
 msgid "Arrange items"
-msgstr "Gegenstände anordnen"
+msgstr "Elemente anordnen"
 
 #. Type: setting
 #. Context: Bezeichnung einer Einstellung in den Einstellungen zu Darstellung und Verhalten der Leseansicht. Bezeichnung einer Einstellung in den Einstellungen zur Statusleiste der Bibliothek.
 #: reader_settings.lua:568 status_bar_settings.lua:320
 msgid "Arrange left items"
-msgstr "Linke Elemente anordnen"
+msgstr "Elemente auf der linken Seite anordnen"
 
 #. Type: setting
 #. Context: Bezeichnung einer Einstellung in den Einstellungen zu Darstellung und Verhalten der Leseansicht. Bezeichnung einer Einstellung in den Einstellungen zur Statusleiste der Bibliothek.
 #: reader_settings.lua:576 status_bar_settings.lua:328
 msgid "Arrange right items"
-msgstr "Rechte Elemente anordnen"
+msgstr "Elemente auf der rechten Seite anordnen"
 
 #. Type: label
 #. Context: Bezeichnung in den Bibliotheksgruppen nach Autoren, Reihen und Schlagwörtern.
@@ -709,13 +709,13 @@ msgstr "Autoren"
 #. Context: sub_item_table = choices(cfg.details, entry[1], { { "auto", _("Auto") }, { "show", _("Show") }, { "hide", _("Hide") }, }, "auto"),
 #: annotation_settings.lua:27 app_launcher_settings.lua:1038 app_launcher_settings.lua:1100
 msgid "Auto"
-msgstr "Auto"
+msgstr "Automatisch"
 
 #. Type: setting
 #. Context: Bezeichnung einer Einstellung in den Einstellungen zu Anbietern von Buchmetadaten.
 #: metadata_settings.lua:173
 msgid "Auto-pick best match"
-msgstr "Automatische Auswahl der besten Übereinstimmung"
+msgstr "Automatische beste Übereinstimmung auswählen"
 
 #. Type: setting
 #. Context: Bezeichnung einer Einstellung in den Einstellungen zu Aufbau und Widgets der Startseite.
@@ -739,7 +739,7 @@ msgstr "Automatischer Ruhezustand"
 #. Context: Bezeichnung einer Einstellung im Bereich der Schnelleinstellungen. Bezeichnung einer Einstellung in den Einstellungen zu den Schaltflächen der Schnelleinstellungen.
 #: quick_settings.lua:1155 menu_settings.lua:57 menu_settings.lua:1088
 msgid "Autorotate"
-msgstr "Automatisch drehen"
+msgstr "Automatische Bildschirmdrehung"
 
 #. Type: setting
 #. Context: In den Geräteinformationen: für Anwendungen verfügbarer Arbeitsspeicher. In den Bluetooth-Ansichten: erkanntes Gerät, das weder gekoppelt noch verbunden ist. In den WLAN-Ansichten: erkanntes Netzwerk ohne aktive oder gespeicherte Verbindung.
@@ -805,13 +805,13 @@ msgstr "Akku"
 #. Context: Bezeichnung einer Einstellung im Menü zur Akkustatistik.
 #: battery_stats_menu.lua:23
 msgid "Battery health"
-msgstr "Batteriezustand"
+msgstr "Akku-Gesundheit"
 
 #. Type: setting
 #. Context: Bezeichnung einer Einstellung in den Einstellungen zu Darstellung und Verhalten der Leseansicht.
 #: reader_settings.lua:282
 msgid "Battery icon"
-msgstr "Batteriesymbol"
+msgstr "Akkusymbol"
 
 #. Type: setting
 #. Context: Bezeichnung einer Einstellung in den Einstellungen zu Darstellung und Verhalten der Leseansicht.
@@ -829,7 +829,10 @@ msgstr "Akkustatistiken"
 #. Context: Hinweis im Formular für Fehlerberichte.
 #: zen_bugreporter.lua:199
 msgid "Before reporting, please disable other plugins and patches to see if this is actually a ZenOS issue."
-msgstr "Bevor Sie einen Bericht einreichen, deaktivieren Sie bitte andere Plugins und Patches, um festzustellen, ob es sich tatsächlich um ein ZenOS-Problem handelt."
+msgstr ""
+"Bevor Sie einen Bericht einreichen, deaktivieren Sie bitte andere Plugins "
+"und Patches, um festzustellen, ob es sich tatsächlich um ein Problem in "
+"ZenOS handelt."
 
 #. Type: setting
 #. Context: Bezeichnung einer Einstellung in den Einstellungen zu Darstellung und Verhalten der Bibliothek.
@@ -877,7 +880,7 @@ msgstr "Bluetooth"
 #. Context: Text eines Dialogs im Bluetooth-Gerätemenü und in den Kopplungsdialogen.
 #: bluetooth_switcher.lua:35
 msgid "Bluetooth device management is unavailable on this device."
-msgstr "Die Bluetooth-Geräteverwaltung ist auf diesem Gerät nicht verfügbar."
+msgstr "Bluetooth-Geräteverwaltung ist auf diesem Gerät nicht verfügbar."
 
 #. Type: title
 #. Context: Überschrift im Bluetooth-Gerätemenü und in den Kopplungsdialogen.
@@ -949,13 +952,13 @@ msgstr "Das Buch wurde ins Archiv verschoben."
 #. Context: Hinweis in den Menüs und Dialogen zum Archivieren von Büchern.
 #: archive_actions.lua:199
 msgid "Book moved to library."
-msgstr "Das Buch wurde in die Bibliothek gebracht."
+msgstr "Das Buch wurde in die Bibliothek verschoben."
 
 #. Type: title
 #. Context: viewer = require("ui/widget/textviewer"):new{ title = record.kind == "note" and _("Book note") or record.title, show_menu = false,
 #: annotation_viewer.lua:169 book_note.lua:100
 msgid "Book note"
-msgstr "Buchnotiz"
+msgstr "Buchanmerkung"
 
 #. Type: setting
 #. Context: Bezeichnung einer Einstellung in den Einstellungen zu Aufbau und Widgets der Startseite.
@@ -979,7 +982,7 @@ msgstr "Buchleiste"
 #. Context: Bezeichnung einer Einstellung in den Einstellungen zu Schaltflächen und Seiten des Schnellzugriffs.
 #: dispatch_action.lua:532 buttons.lua:43 page_browser_tabs.lua:52 app_launcher_settings.lua:98 app_launcher_settings.lua:1072
 msgid "Book switcher"
-msgstr "Buchumschalter"
+msgstr "Buchwechsler"
 
 #. Type: setting
 #. Context: Bezeichnung einer Einstellung in den Einstellungen zur Ansicht am Buchende. Bezeichnung einer Einstellung in den Einstellungen zu Darstellung und Verhalten der Leseansicht.
@@ -1021,7 +1024,7 @@ msgstr "Bücher"
 #. Context: Bezeichnung auf der Seite der Lesestatistiken.
 #: stats_page.lua:934
 msgid "Books read"
-msgstr "Bücher gelesen"
+msgstr "Gelesene Bücher"
 
 #. Type: title
 #. Context: Überschrift in den Einstellungen zur Navigationsleiste.
@@ -1117,7 +1120,7 @@ msgstr "Calibre"
 #. Context: Text eines Dialogs in der Navigationsleiste der Bibliothek.
 #: navbar.lua:1542
 msgid "Calibre plugin is not installed."
-msgstr "Calibre-Plugin ist nicht installiert."
+msgstr "Das Calibre-Plugin ist nicht installiert."
 
 #. Type: setting
 #. Context: Bezeichnung einer Einstellung in den Einstellungen zu den Schaltflächen der Schnelleinstellungen. Bezeichnung in den Navigationsreitern und auf den Schnelleinstellungs-Schaltflächen. Bezeichnung einer Einstellung in den Einstellungen zur Navigationsleiste.
@@ -1255,7 +1258,7 @@ msgstr "Wählen Sie eine Edition"
 #. Context: Überschrift in den Einstellungen zu Schaltflächen und Seiten des Schnellzugriffs. Überschrift in den Einstellungen zu den Schaltflächen der Schnelleinstellungen. Überschrift in den Einstellungen zu Aufbau und Widgets der Startseite. Wird auch an anderen Stellen in ZenOS verwendet.
 #: app_launcher_settings.lua:497 menu_settings.lua:463 home_settings.lua:1421 navbar_settings.lua:686 navbar_settings.lua:708
 msgid "Choose control"
-msgstr "Wählen Sie Kontrolle"
+msgstr "Wählen Sie die Einstellung"
 
 #. Type: label
 #. Context: Bezeichnung im Editor für Buchmetadaten.
@@ -1279,7 +1282,7 @@ msgstr "Wählen Sie das KOReader-Menü"
 #. Context: Bezeichnung einer Einstellung in den Einstellungen zu Anbietern von Buchmetadaten.
 #: metadata_settings.lua:184
 msgid "Choose match manually"
-msgstr "Manuelle Auswahl der passenden Übereinstimmung"
+msgstr "Manuelle Auswahl der Übereinstimmung"
 
 #. Type: title
 #. Context: Überschrift in den Einstellungen zu Schaltflächen und Seiten des Schnellzugriffs. Überschrift in den Einstellungen zu den Schaltflächen der Schnelleinstellungen. Überschrift in den Einstellungen zu Aufbau und Widgets der Startseite. Wird auch an anderen Stellen in ZenOS verwendet.
@@ -1291,13 +1294,13 @@ msgstr "Plugin-Menü auswählen"
 #. Context: Überschrift in den Einstellungen zu Aufbau und Widgets der Startseite. Überschrift in den Einstellungen zur Navigationsleiste.
 #: home_settings.lua:1331 navbar_settings.lua:414
 msgid "Choose tab"
-msgstr "Wählen Sie eine Registerkarte"
+msgstr "Wählen Sie einen Tab"
 
 #. Type: title
 #. Context: Überschrift in den Ordner- und Schlagwortauswahlen der Bibliothek.
 #: library_destination.lua:51
 msgid "Choose tag"
-msgstr "Tag auswählen"
+msgstr "Schlagwort auswählen"
 
 #. Type: description
 #. Context: Hilfetext in der Einrichtungsanleitung.
@@ -1351,7 +1354,7 @@ msgstr "Google Books API-Schlüssel löschen"
 #. Context: Bezeichnung einer Einstellung in den Einstellungen zu Anbietern von Buchmetadaten.
 #: metadata_settings.lua:108
 msgid "Clear Hardcover token"
-msgstr "Entferne Hardcover-Token"
+msgstr "Hardcover-Token löschen"
 
 #. Type: button
 #. Context: Beschriftung einer Schaltfläche in den Einstellungen zu Anbietern von Buchmetadaten.
@@ -1465,7 +1468,9 @@ msgstr "Verbindung zu %1 statt %2 hergestellt. Das Passwort ist möglicherweise 
 #. Context: Hinweis im WLAN-Netzwerkmenü und in den Verbindungsdialogen.
 #: network_switcher.lua:464
 msgid "Connected to %1, but no IP address or default route was assigned."
-msgstr "Verbindung zu %1 hergestellt, aber keine IP-Adresse oder Standardroute zugewiesen."
+msgstr ""
+"Verbindung zu %1 hergestellt, aber es wurde keine IP-Adresse oder "
+"Standardroute zugewiesen."
 
 #. Type: message
 #. Context: Hinweis in den Benachrichtigungen zur WLAN-Verbindung. Hinweis im WLAN-Netzwerkmenü und in den Verbindungsdialogen.
