@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: zenos 3.0.0\n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-12-03 08:54+0000\n"
+"PO-Revision-Date: 2026-12-05 10:54+0000\n"
 "Last-Translator: Kaltenstein <kaltenstein@mercury-labs.de>\n"
 "Language-Team: German <http://weblate.mercury-labs.de/projects/zenos/zen-os-"
 "plugin/de/>\n"
@@ -1940,7 +1940,7 @@ msgstr "Datum"
 #. Context: Bezeichnung in der Buchbibliothek. Bezeichnung im Kontextmenü für Bücher und Ordner.
 #: browser_folder_sort.lua:115 context_menu.lua:2634
 msgid "Date added"
-msgstr "Datum hinzugefügt"
+msgstr "Hinzugefügt am"
 
 #. Type: label
 #. Context: Bezeichnung auf der Startseite und in ihren Widgets.
